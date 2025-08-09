@@ -1,0 +1,39 @@
+.JobList {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.JobList-header {
+  text-align: center;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 2rem;
+}
+
+.JobList-title {
+  color: #2c3e50;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.JobList-count {
+  text-align: right;
+}
+
+.JobList-no-results {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+  margin-top: 2rem;
+}
+
+.JobList-no-results .lead {
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.JobList-list {
+  margin-top: 2rem;
+}

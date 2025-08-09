@@ -1,0 +1,39 @@
+.CompanyCard {
+  text-decoration: none;
+  color: inherit;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+.CompanyCard:hover {
+  text-decoration: none;
+  color: inherit;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.CompanyCard .card-body {
+  padding: 1rem;
+}
+
+.CompanyCard img {
+  max-width: 50px;
+  max-height: 50px;
+}
+
+.JobCard {
+  margin-bottom: 1rem;
+}
+
+.SearchForm {
+  margin-bottom: 2rem;
+}
+
+.SearchForm .form-inline {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.SearchForm .form-control {
+  flex: 1;
+}

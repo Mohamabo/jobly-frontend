@@ -1,0 +1,116 @@
+.JobCard {
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.JobCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  border-color: #007bff;
+}
+
+.JobCard .card-body {
+  padding: 1.5rem;
+}
+
+.JobCard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.JobCard-title-section {
+  flex: 1;
+  min-width: 0; /* Allows text to truncate */
+}
+
+.JobCard-job-title {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.JobCard-company {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.JobCard-apply-section {
+  flex-shrink: 0;
+}
+
+.JobCard-apply-btn {
+  min-width: 85px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.JobCard-apply-btn:disabled {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+.JobCard-apply-btn.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.JobCard-details {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-top: 0.75rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.JobCard-detail-item {
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.JobCard-detail-item strong {
+  color: #2c3e50;
+  margin-right: 0.25rem;
+}
+
+.JobCard .text-info {
+  text-decoration: none;
+  color: #007bff !important;
+  transition: color 0.2s ease;
+}
+
+.JobCard .text-info:hover {
+  color: #0056b3 !important;
+  text-decoration: underline;
+}
+
+.JobList-list {
+  margin-top: 1.5rem;
+}
+
+/* Responsive design */
+@media (max-width: 576px) {
+  .JobCard-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .JobCard-apply-section {
+    margin-top: 0.75rem;
+  }
+  
+  .JobCard-details {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
